@@ -2630,7 +2630,19 @@
   {
     "Country": "IL",
     "IP": "147.236.148.0",
-    "PrefixLength": "21",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "IL",
+    "IP": "147.236.152.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "IL",
+    "IP": "147.236.153.0",
+    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {
@@ -3645,12 +3657,6 @@
     "Country": "IL",
     "IP": "185.197.182.0",
     "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "IL",
-    "IP": "185.197.204.0",
-    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -4712,6 +4718,12 @@
   {
     "Country": "IL",
     "IP": "193.47.248.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "IL",
+    "IP": "193.84.67.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },

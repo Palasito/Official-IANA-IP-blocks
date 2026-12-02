@@ -907,12 +907,6 @@
   },
   {
     "Country": "SG",
-    "IP": "45.249.100.0",
-    "PrefixLength": "22",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "SG",
     "IP": "45.250.160.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -4129,12 +4123,6 @@
   },
   {
     "Country": "SG",
-    "IP": "103.218.24.0",
-    "PrefixLength": "22",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "SG",
     "IP": "103.221.240.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -5978,6 +5966,12 @@
   {
     "Country": "SG",
     "IP": "141.229.80.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "SG",
+    "IP": "141.229.122.0",
     "PrefixLength": "23",
     "Version": "ipv4"
   },
