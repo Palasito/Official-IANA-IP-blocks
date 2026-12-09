@@ -2125,6 +2125,12 @@
   },
   {
     "Country": "AE",
+    "IP": "80.173.116.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "AE",
     "IP": "80.224.180.0",
     "PrefixLength": "23",
     "Version": "ipv4"
@@ -3230,6 +3236,12 @@
   {
     "Country": "AE",
     "IP": "92.63.188.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "AE",
+    "IP": "92.63.224.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },

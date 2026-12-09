@@ -3817,12 +3817,6 @@
   },
   {
     "Country": "ES",
-    "IP": "80.173.116.0",
-    "PrefixLength": "23",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "ES",
     "IP": "80.173.120.0",
     "PrefixLength": "21",
     "Version": "ipv4"
@@ -11804,12 +11798,6 @@
   {
     "Country": "ES",
     "IP": "185.90.208.0",
-    "PrefixLength": "22",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "ES",
-    "IP": "185.90.252.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },
