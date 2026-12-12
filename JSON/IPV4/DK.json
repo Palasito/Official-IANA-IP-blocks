@@ -3565,6 +3565,12 @@
   },
   {
     "Country": "DK",
+    "IP": "185.57.26.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "DK",
     "IP": "185.58.60.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -7317,12 +7323,6 @@
     "Country": "DK",
     "IP": "193.202.110.0",
     "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "DK",
-    "IP": "193.203.210.0",
-    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {
