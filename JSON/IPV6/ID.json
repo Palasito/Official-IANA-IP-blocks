@@ -625,6 +625,12 @@
   },
   {
     "Country": "ID",
+    "IP": "2001:df0:aa0::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
     "IP": "2001:df0:b00::",
     "PrefixLength": "48",
     "Version": "ipv6"

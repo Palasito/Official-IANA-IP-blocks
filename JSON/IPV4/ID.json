@@ -34591,6 +34591,12 @@
   },
   {
     "Country": "ID",
+    "IP": "192.156.249.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "ID",
     "IP": "192.172.246.0",
     "PrefixLength": "24",
     "Version": "ipv4"
