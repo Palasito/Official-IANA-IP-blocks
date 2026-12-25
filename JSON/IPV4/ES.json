@@ -157,12 +157,6 @@
   },
   {
     "Country": "ES",
-    "IP": "2.152.102.0",
-    "PrefixLength": "23",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "ES",
     "IP": "2.152.112.0",
     "PrefixLength": "20",
     "Version": "ipv4"
@@ -177,12 +171,6 @@
     "Country": "ES",
     "IP": "2.152.182.0",
     "PrefixLength": "23",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "ES",
-    "IP": "2.152.188.0",
-    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -3925,8 +3913,8 @@
   },
   {
     "Country": "ES",
-    "IP": "80.224.224.0",
-    "PrefixLength": "21",
+    "IP": "80.224.228.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
