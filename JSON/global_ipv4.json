@@ -110695,6 +110695,12 @@
   },
   {
     "Country": "BD",
+    "IP": "141.229.250.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BD",
     "IP": "144.48.84.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -630793,6 +630799,12 @@
   },
   {
     "Country": "ID",
+    "IP": "141.229.248.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "ID",
     "IP": "144.48.12.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -637455,6 +637467,12 @@
     "Country": "ID",
     "IP": "192.232.48.0",
     "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "ID",
+    "IP": "192.234.58.0",
+    "PrefixLength": "24",
     "Version": "ipv4"
   },
   {
@@ -747739,12 +747757,6 @@
   },
   {
     "Country": "JP",
-    "IP": "23.137.116.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "JP",
     "IP": "23.142.132.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -760855,12 +760867,6 @@
   },
   {
     "Country": "JP",
-    "IP": "142.249.204.0",
-    "PrefixLength": "22",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "JP",
     "IP": "143.90.0.0",
     "PrefixLength": "16",
     "Version": "ipv4"
@@ -769335,12 +769341,6 @@
     "Country": "JP",
     "IP": "195.181.224.0",
     "PrefixLength": "20",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "JP",
-    "IP": "198.28.0.0",
-    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -1135879,6 +1135879,12 @@
   },
   {
     "Country": "US",
+    "IP": "23.137.116.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
     "IP": "23.137.120.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -1259786,6 +1259792,12 @@
   {
     "Country": "US",
     "IP": "142.249.200.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "142.249.204.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },
@@ -1394961,6 +1394973,12 @@
     "Country": "US",
     "IP": "198.27.128.0",
     "PrefixLength": "17",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "198.28.0.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {

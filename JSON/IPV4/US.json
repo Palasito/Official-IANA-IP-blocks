@@ -6619,6 +6619,12 @@
   },
   {
     "Country": "US",
+    "IP": "23.137.116.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
     "IP": "23.137.120.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -130526,6 +130532,12 @@
   {
     "Country": "US",
     "IP": "142.249.200.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "142.249.204.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },
@@ -265701,6 +265713,12 @@
     "Country": "US",
     "IP": "198.27.128.0",
     "PrefixLength": "17",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "198.28.0.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
