@@ -12691,12 +12691,6 @@
   },
   {
     "Country": "AT",
-    "IP": "2001:67c:ce0::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "AT",
     "IP": "2001:67c:d10::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -15855,6 +15849,24 @@
     "Country": "AU",
     "IP": "2001:388:8000::",
     "PrefixLength": "33",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AU",
+    "IP": "2001:678:720::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AU",
+    "IP": "2001:678:f08::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AU",
+    "IP": "2001:67c:fe4::",
+    "PrefixLength": "48",
     "Version": "ipv6"
   },
   {
@@ -20365,12 +20377,6 @@
   },
   {
     "Country": "AU",
-    "IP": "2001:df7:7580::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "AU",
     "IP": "2001:df7:7600::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -23888,12 +23894,6 @@
   {
     "Country": "AU",
     "IP": "2403:9000::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "AU",
-    "IP": "2403:97c0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -57157,12 +57157,6 @@
   },
   {
     "Country": "BR",
-    "IP": "2804:26d0::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "BR",
     "IP": "2804:26d4::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -65012,12 +65006,6 @@
   {
     "Country": "BR",
     "IP": "2804:3f5c::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "BR",
-    "IP": "2804:3f60::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -81835,6 +81823,12 @@
   },
   {
     "Country": "BR",
+    "IP": "2804:7228::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
     "IP": "2804:722c::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -95750,6 +95744,12 @@
   {
     "Country": "BR",
     "IP": "2804:9bdc::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
+    "IP": "2804:9be0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -140113,6 +140113,12 @@
   },
   {
     "Country": "DE",
+    "IP": "2001:67c:2f90::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "DE",
     "IP": "2001:67c:2fa4::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -164653,12 +164659,6 @@
   },
   {
     "Country": "ES",
-    "IP": "2a0b:d00::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "ES",
     "IP": "2a0b:1f80::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -187423,12 +187423,6 @@
   },
   {
     "Country": "GB",
-    "IP": "2a0e:edc0::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "GB",
     "IP": "2a0e:f100::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -200503,7 +200497,19 @@
   },
   {
     "Country": "ID",
+    "IP": "2001:df0:1060::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
     "IP": "2001:df0:1080::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
+    "IP": "2001:df0:10a0::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },
@@ -244657,12 +244663,6 @@
   },
   {
     "Country": "IT",
-    "IP": "2a05:23c0::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "IT",
     "IP": "2a05:2780::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -266713,12 +266713,6 @@
   },
   {
     "Country": "MX",
-    "IP": "2801:c4:b1::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "MX",
     "IP": "2801:c4:b3::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -279145,12 +279139,6 @@
   },
   {
     "Country": "NL",
-    "IP": "2a07:94c0::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "NL",
     "IP": "2a07:9ac0::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -289357,12 +289345,6 @@
   },
   {
     "Country": "NZ",
-    "IP": "2001:df4:61c0::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "NZ",
     "IP": "2001:df4:7840::",
     "PrefixLength": "47",
     "Version": "ipv6"
@@ -291326,12 +291308,6 @@
   {
     "Country": "OM",
     "IP": "2a06:dac0::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "OM",
-    "IP": "2a07:bb00::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
@@ -301161,12 +301137,6 @@
     "Country": "PL",
     "IP": "2a03:f840::",
     "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "PL",
-    "IP": "2a04:80::",
-    "PrefixLength": "29",
     "Version": "ipv6"
   },
   {
@@ -313675,12 +313645,6 @@
   },
   {
     "Country": "RU",
-    "IP": "2a03:7540::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "RU",
     "IP": "2a03:7620::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -321997,6 +321961,12 @@
   },
   {
     "Country": "SA",
+    "IP": "2a03:5c0::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "SA",
     "IP": "2a03:11e0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -330223,12 +330193,6 @@
   },
   {
     "Country": "SE",
-    "IP": "2a03:4440::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "SE",
     "IP": "2a03:4bc0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -331639,12 +331603,6 @@
   },
   {
     "Country": "SE",
-    "IP": "2a0f:1600::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "SE",
     "IP": "2a0f:3300::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -332522,12 +332480,6 @@
   {
     "Country": "SG",
     "IP": "2001:df0:4c80::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "SG",
-    "IP": "2001:df0:5a40::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },
@@ -340951,6 +340903,12 @@
   },
   {
     "Country": "TR",
+    "IP": "2a03:f0c0::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "TR",
     "IP": "2a03:f3c0::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -345314,6 +345272,12 @@
   {
     "Country": "TW",
     "IP": "2402:8620::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "TW",
+    "IP": "2402:8be0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -358029,6 +357993,24 @@
     "Country": "US",
     "IP": "2602:81f:f000::",
     "PrefixLength": "44",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f201::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f202::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f203::",
+    "PrefixLength": "40",
     "Version": "ipv6"
   },
   {
@@ -418093,6 +418075,12 @@
   },
   {
     "Country": "VE",
+    "IP": "2803:75a0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "VE",
     "IP": "2803:75c0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -418226,6 +418214,12 @@
   {
     "Country": "VE",
     "IP": "2803:8d50::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "VE",
+    "IP": "2803:8da0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },

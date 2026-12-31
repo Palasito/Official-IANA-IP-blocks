@@ -49,6 +49,24 @@
   },
   {
     "Country": "AU",
+    "IP": "2001:678:720::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AU",
+    "IP": "2001:678:f08::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AU",
+    "IP": "2001:67c:fe4::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AU",
     "IP": "2001:7fa:9::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -4555,12 +4573,6 @@
   },
   {
     "Country": "AU",
-    "IP": "2001:df7:7580::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "AU",
     "IP": "2001:df7:7600::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -8078,12 +8090,6 @@
   {
     "Country": "AU",
     "IP": "2403:9000::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "AU",
-    "IP": "2403:97c0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
