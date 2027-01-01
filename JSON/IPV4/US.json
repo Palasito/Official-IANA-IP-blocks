@@ -28573,6 +28573,12 @@
   },
   {
     "Country": "US",
+    "IP": "45.82.116.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
     "IP": "45.83.184.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -99933,6 +99939,12 @@
     "Country": "US",
     "IP": "104.166.192.0",
     "PrefixLength": "18",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "104.167.16.0",
+    "PrefixLength": "24",
     "Version": "ipv4"
   },
   {
